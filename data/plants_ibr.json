@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Quaid-e-Azam Solar Park",
+    "tech": "Solar PV",
+    "is_ibr": true,
+    "is_gfm": false,
+    "capacity_mw": 400,
+    "city": "Bahawalpur",
+    "locality": "Cholistan Desert / Lal Sohanra",
+    "operator": "QA Solar / Zorlu / Zonergy",
+    "lat": 29.3189,
+    "lon": 71.8164
+  },
+  {
+    "name": "Jhimpir Wind Cluster",
+    "tech": "Wind",
+    "is_ibr": true,
+    "is_gfm": false,
+    "capacity_mw": 1235,
+    "city": "Thatta",
+    "locality": "Jhimpir-Gharo Wind Corridor",
+    "operator": "NTDC / HESCO Grid",
+    "lat": 25.0236,
+    "lon": 68.0061
+  },
+  {
+    "name": "Karachi Nuclear Power Plant (K-2 & K-3)",
+    "tech": "Nuclear",
+    "is_ibr": false,
+    "is_gfm": false,
+    "capacity_mw": 2290,
+    "city": "Karachi",
+    "locality": "Paradise Point / Hawksbay",
+    "operator": "PAEC / K-Electric & NTDC",
+    "lat": 24.8447,
+    "lon": 66.7883
+  },
+  {
+    "name": "JDW Sugar Mills Co-Generation",
+    "tech": "Co-Generation",
+    "is_ibr": false,
+    "is_gfm": false,
+    "capacity_mw": 26.6,
+    "city": "Rahim Yar Khan",
+    "locality": "Sadiqabad",
+    "operator": "JDW Power",
+    "lat": 28.3167,
+    "lon": 70.1333
+  }
+]
