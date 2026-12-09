@@ -38,7 +38,7 @@ if gfm_only:
     filtered = filtered[filtered["is_gfm"] == True]
 
 # --- Interactive Folium Map Centered on Pakistan ---
-m = folium.Map(location=[30.3753, 69.3451], zoom_start=5, tiles="CartoDB dark_matter")
+m = folium.Map(location=[30.3753, 69.3451], zoom_start=5, tiles="OpenStreetMap")
 cluster = MarkerCluster().add_to(m)
 
 color_map = {
