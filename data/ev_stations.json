@@ -1,1 +1,1932 @@
-[]
+[
+  {
+    "name": "Balakot EV Hub",
+    "city": "Balakot",
+    "charger_type": "AC Type 2/Socket",
+    "lat": 34.544618,
+    "lon": 73.348936,
+    "power_kw": 7.0,
+    "corridor_or_area": "Near Shell Pump",
+    "operator": "Solar Powered"
+  },
+  {
+    "name": "Hotel Elites NathiaGali",
+    "city": "NathiaGali",
+    "charger_type": "DC Fast CCS2",
+    "lat": 34.070968,
+    "lon": 73.383495,
+    "power_kw": 20.0,
+    "corridor_or_area": "Nathia Gali Rd, adjacent MCB Bank",
+    "operator": "Hotel Elites"
+  },
+  {
+    "name": "Pine View Hotel & Restaurant",
+    "city": "Balakot",
+    "charger_type": "AC Type 2/Socket",
+    "lat": 34.500064,
+    "lon": 73.352363,
+    "power_kw": 7.0,
+    "corridor_or_area": "Tarrana, Balakot",
+    "operator": "Pine View Hotel"
+  },
+  {
+    "name": "Cedarwood Hotel and Resort Shogran",
+    "city": "Shogran",
+    "charger_type": "AC Type 2/Socket",
+    "lat": 34.639924,
+    "lon": 73.459878,
+    "power_kw": 7.0,
+    "corridor_or_area": "Shogran",
+    "operator": "Cedarwood Hotel"
+  },
+  {
+    "name": "Hubco Green Limited - Alpine Hotel & Resort",
+    "city": "Nathia Gali",
+    "charger_type": "DC Fast CCS2",
+    "lat": 34.074478,
+    "lon": 73.383251,
+    "power_kw": 30.0,
+    "corridor_or_area": "Alpine Hotel &. Resort",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Pearl-Continental Hotel Bhurban",
+    "city": "Murree",
+    "charger_type": "AC Socket",
+    "lat": 33.956994,
+    "lon": 73.459142,
+    "power_kw": 3.0,
+    "corridor_or_area": "Bhurban",
+    "operator": "PC Hotel"
+  },
+  {
+    "name": "Murree EV Charger",
+    "city": "Murree",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.891925,
+    "lon": 73.4033,
+    "power_kw": 120.0,
+    "corridor_or_area": "Musiari Link Road",
+    "operator": "Private Operator"
+  },
+  {
+    "name": "PSO Gas Centre 2 EV Charge Hub",
+    "city": "Peshawar",
+    "charger_type": "DC Fast CCS2/CHAdeMO",
+    "lat": 34.028729,
+    "lon": 71.61559,
+    "power_kw": 120.0,
+    "corridor_or_area": "Peshawar Ring Road",
+    "operator": "PSO"
+  },
+  {
+    "name": "Hubco Green Limited - Attock Petroleum Hakla (North Bound)",
+    "city": "Hakla",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.62573,
+    "lon": 72.847828,
+    "power_kw": 120.0,
+    "corridor_or_area": "607 Street 13G",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Harro Rest Area – North Bound",
+    "city": "Harro",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.834593,
+    "lon": 72.624802,
+    "power_kw": 120.0,
+    "corridor_or_area": "M-1 Motorway, Harro Rest Area",
+    "operator": "Orbit Energy"
+  },
+  {
+    "name": "Harro Rest Area – South Bound",
+    "city": "Harro",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.834788,
+    "lon": 72.626251,
+    "power_kw": 120.0,
+    "corridor_or_area": "M-1 Motorway, Harro Rest Area",
+    "operator": "Orbit Energy"
+  },
+  {
+    "name": "CNG Station Chakri – North Bound (M-2)",
+    "city": "Chakri",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 33.321713,
+    "lon": 72.78327,
+    "power_kw": 360.0,
+    "corridor_or_area": "M-2 Motorway, Chakri Service Area",
+    "operator": "Indigost"
+  },
+  {
+    "name": "Kallar Kahar Service Area – South Bound",
+    "city": "Kallar Kahar",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 32.780789,
+    "lon": 72.716739,
+    "power_kw": 360.0,
+    "corridor_or_area": "M-2 Motorway, Kallar Kahar",
+    "operator": "NHA EV Network"
+  },
+  {
+    "name": "Sial Service Area – North Bound (M-2)",
+    "city": "Sial",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 31.96847,
+    "lon": 73.111545,
+    "power_kw": 360.0,
+    "corridor_or_area": "M-2 Motorway, Sial Service Area",
+    "operator": "NHA EV Network"
+  },
+  {
+    "name": "Bhera Service Area (M-2) South Bound",
+    "city": "Bhera",
+    "charger_type": "DC Fast CCS2",
+    "lat": 32.454522,
+    "lon": 72.88813,
+    "power_kw": 120.0,
+    "corridor_or_area": "M-2 Motorway, Bhera",
+    "operator": "PSO"
+  },
+  {
+    "name": "Malik Petroleum – Balkasar (M-2)",
+    "city": "Balkasar",
+    "charger_type": "AC Type 2",
+    "lat": 32.943838,
+    "lon": 72.566568,
+    "power_kw": 7.0,
+    "corridor_or_area": "11 km from Balkasar Interchange, M-2",
+    "operator": "Malik Petroleum"
+  },
+  {
+    "name": "Elite Charging Station (G-6/4 Aramco)",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2/ChaDeMo",
+    "lat": 33.714876,
+    "lon": 73.097112,
+    "power_kw": 120.0,
+    "corridor_or_area": "G-6/4, Aramco",
+    "operator": "Elite Charging"
+  },
+  {
+    "name": "EV Charging Station – I-10/3 Tesla Industries",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.654373,
+    "lon": 73.036221,
+    "power_kw": 60.0,
+    "corridor_or_area": "I-10/3, Tesla Industries",
+    "operator": "Tesla Industries"
+  },
+  {
+    "name": "EV Charging Station – Blue Area",
+    "city": "Islamabad",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 33.716727,
+    "lon": 73.067821,
+    "power_kw": 180.0,
+    "corridor_or_area": "Attock Petroleum, Jinnah Avenue",
+    "operator": "Private Operator"
+  },
+  {
+    "name": "EV Charging Station – Centaurus Mall",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.708108,
+    "lon": 73.050171,
+    "power_kw": 60.0,
+    "corridor_or_area": "Centaurus Mall, Basement Parking",
+    "operator": "Private Operator"
+  },
+  {
+    "name": "Islamabad Club EV Station",
+    "city": "Islamabad",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 33.706161,
+    "lon": 73.105698,
+    "power_kw": 150.0,
+    "corridor_or_area": "Islamabad Club, Murree Road",
+    "operator": "Islamabad Club"
+  },
+  {
+    "name": "Hubco Green Limited - PSO Marwat",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.668077,
+    "lon": 73.077167,
+    "power_kw": 60.0,
+    "corridor_or_area": "Rehman Baba Rd, I-8/3 I 8 Markaz I-8",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Go Green Avenue - Giga Mall EV Station",
+    "city": "Rawalpindi",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.521111,
+    "lon": 73.158519,
+    "power_kw": 120.0,
+    "corridor_or_area": "Giga Mall, DHA Phase 2 (DHA Entrance Side)",
+    "operator": "Go Green Avenue"
+  },
+  {
+    "name": "Hubco Green Limited - ZETA 1 Mall",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.519748,
+    "lon": 73.15844,
+    "power_kw": 30.0,
+    "corridor_or_area": "Main G.T. Rd, opposite DHA 2, Zaraj Housing Society Sector A",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Attock Fuel Pump – Old Airport Road",
+    "city": "Rawalpindi",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 33.588282,
+    "lon": 73.074877,
+    "power_kw": 180.0,
+    "corridor_or_area": "Old Airport Road",
+    "operator": "Attock Petroleum"
+  },
+  {
+    "name": "Shell Recharge – Shami Road",
+    "city": "Lahore",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 31.521259,
+    "lon": 74.36825,
+    "power_kw": 180.0,
+    "corridor_or_area": "Shell Station, Lahore Cantt",
+    "operator": "Shell Pakistan"
+  },
+  {
+    "name": "EURO Express 18",
+    "city": "Lahore",
+    "charger_type": "DC Ultra-Fast CCS2/CHadeMo/CCS1/TESLA",
+    "lat": 31.461863,
+    "lon": 74.436637,
+    "power_kw": 180.0,
+    "corridor_or_area": "Euro Pump, Bedian Road (near Askari 11 Gate)",
+    "operator": "EURO Express"
+  },
+  {
+    "name": "Go Green Avenue - Packages Mall",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2/CHadeMo/CCS1/GB/T",
+    "lat": 31.471738,
+    "lon": 74.35604,
+    "power_kw": 120.0,
+    "corridor_or_area": "Packages Mall, Walton Road",
+    "operator": "Go Green Avenue"
+  },
+  {
+    "name": "Dongfeng × Chawla Green Motors",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.513157,
+    "lon": 74.341665,
+    "power_kw": 30.0,
+    "corridor_or_area": "Main Boulevard Gulberg",
+    "operator": "Chawla Green Motors"
+  },
+  {
+    "name": "Go Green Charging – Main Boulevard Gulberg",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.514475,
+    "lon": 74.342505,
+    "power_kw": 20.0,
+    "corridor_or_area": "Main Boulevard Gulberg",
+    "operator": "Go Green Avenue"
+  },
+  {
+    "name": "EV Charging Station – Metro Thokar",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2/CHadeMo/Type 2",
+    "lat": 31.467178,
+    "lon": 74.235359,
+    "power_kw": 60.0,
+    "corridor_or_area": "Metro Thokar",
+    "operator": "A-Charge"
+  },
+  {
+    "name": "Hubco Green Limited - PSO BTL",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.384787,
+    "lon": 74.16887,
+    "power_kw": 60.0,
+    "corridor_or_area": "Plot No, 103/A Canal Gardens Main Rd, Executive Lodges Sector B Bahria Town",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "EV Charging Station – PSO Girja Chowk",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2/CHadeMo",
+    "lat": 31.522239,
+    "lon": 74.379727,
+    "power_kw": 60.0,
+    "corridor_or_area": "Girja Chowk, PSO",
+    "operator": "PSO"
+  },
+  {
+    "name": "Hubco Green Limited - PGL Jasmine",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.505681,
+    "lon": 74.349116,
+    "power_kw": 120.0,
+    "corridor_or_area": "Plot#22, B1-C MM Alam Road Gulberg III",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Shell Recharge – Lyallpur Galleria",
+    "city": "Faisalabad",
+    "charger_type": "DC Fast CCS2/CHAdeMO",
+    "lat": 31.439873,
+    "lon": 73.134405,
+    "power_kw": 120.0,
+    "corridor_or_area": "Near Lyallpur Galleria Mall",
+    "operator": "Shell Pakistan"
+  },
+  {
+    "name": "Hyundai Gujrat Electric Charger",
+    "city": "Gujrat",
+    "charger_type": "DC Fast CCS2",
+    "lat": 32.574072,
+    "lon": 74.042546,
+    "power_kw": 60.0,
+    "corridor_or_area": "Gujrat Bypass, opposite Murarian Shareef",
+    "operator": "Hyundai Gujrat"
+  },
+  {
+    "name": "Attock Petrol – Sialkot Bypass",
+    "city": "Gujranwala",
+    "charger_type": "DC Fast CCS2/GB/T",
+    "lat": 32.179954,
+    "lon": 74.226111,
+    "power_kw": 80.0,
+    "corridor_or_area": "Attock Pump, Jinnah Road, Sialkot Bypass",
+    "operator": "Attock Petroleum"
+  },
+  {
+    "name": "EV Charging Station, Pindi Bhattian South Bound",
+    "city": "Pindi Bhattian",
+    "charger_type": "DC Ultra-Fast CCS2/CHAdeMO",
+    "lat": 31.934236,
+    "lon": 73.287455,
+    "power_kw": 150.0,
+    "corridor_or_area": "Pindi Bhattian",
+    "operator": "Private Operator"
+  },
+  {
+    "name": "Centre Point Hotel – M-4 Gojra",
+    "city": "Gojra",
+    "charger_type": "AC Type 2",
+    "lat": 31.162704,
+    "lon": 72.642972,
+    "power_kw": 7.0,
+    "corridor_or_area": "M-4 Motorway, outside Gojra Toll Plaza",
+    "operator": "Centre Point Hotel"
+  },
+  {
+    "name": "Hubco Green Limited - PSO Magic River",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.545743,
+    "lon": 74.255207,
+    "power_kw": 60.0,
+    "corridor_or_area": "River Ravi Bridge, Lahore - Islamabad Motorway M- 2",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Pakistan State Oil (PSO) – Multan",
+    "city": "Multan",
+    "charger_type": "DC Fast CCS2/CHAdeMO",
+    "lat": 30.1789,
+    "lon": 71.446023,
+    "power_kw": 120.0,
+    "corridor_or_area": "Multan",
+    "operator": "PSO"
+  },
+  {
+    "name": "9 Star Arcade",
+    "city": "Multan",
+    "charger_type": "DC Fast CCS2",
+    "lat": 30.293859,
+    "lon": 71.502382,
+    "power_kw": 30.0,
+    "corridor_or_area": "Bosan Road, opposite DHA Gate",
+    "operator": "Private"
+  },
+  {
+    "name": "Abdul Hakeem – M3 Toll Plaza",
+    "city": "Abdul Hakeem",
+    "charger_type": "DC Fast CCS2",
+    "lat": 30.561563,
+    "lon": 72.080819,
+    "power_kw": 120.0,
+    "corridor_or_area": "M3 Motorway Toll Plaza, Abdul Hakeem",
+    "operator": "Private"
+  },
+  {
+    "name": "Thal Rice Mill – Chowk Azam",
+    "city": "Chowk Azam",
+    "charger_type": "DC Fast CCS2",
+    "lat": 30.988339,
+    "lon": 71.2165,
+    "power_kw": 60.0,
+    "corridor_or_area": "Chowk Azam, Layyah District",
+    "operator": "Private Operator"
+  },
+  {
+    "name": "Hubco Green Limited - PSO Zahir Pir (South Bound)",
+    "city": "Zahir Pir",
+    "charger_type": "DC Fast CCS2",
+    "lat": 28.920086,
+    "lon": 70.623851,
+    "power_kw": 60.0,
+    "corridor_or_area": "Service Area",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Hubco Green Limited - PSO Zahir Pir (North Bound)",
+    "city": "Zahir Pir",
+    "charger_type": "DC Fast CCS2",
+    "lat": 28.922298,
+    "lon": 70.623084,
+    "power_kw": 60.0,
+    "corridor_or_area": "Zahir Pir Service Area North, M-5 Sukkur - Multan Motorway",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Hubco Green Limited - PSO Q-Star",
+    "city": "Karachi",
+    "charger_type": "DC Fast CCS2",
+    "lat": 24.852994,
+    "lon": 67.052726,
+    "power_kw": 60.0,
+    "corridor_or_area": "Q Star, Main Korangi Rd, opposite CSD, D.H.A. Phase 1 Karachi Cantonment",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Inverex Showroom",
+    "city": "Karachi",
+    "charger_type": "DC Fast CCS2",
+    "lat": 24.867891,
+    "lon": 67.085273,
+    "power_kw": 60.0,
+    "corridor_or_area": "Main Shahrah-e-Faisal, near EOBI House",
+    "operator": "Inverex"
+  },
+  {
+    "name": "Hascol Pump (BMW Destination)",
+    "city": "Karachi",
+    "charger_type": "AC Type 2",
+    "lat": 24.882788,
+    "lon": 67.114068,
+    "power_kw": 7.0,
+    "corridor_or_area": "Shahrah-e-Faisal",
+    "operator": "BMW Destination"
+  },
+  {
+    "name": "Shell Recharge - Karachi Hyderabad Motorway M9",
+    "city": "Karachi",
+    "charger_type": "DC Fast CCS2/CHAdeMO",
+    "lat": 24.985531,
+    "lon": 67.215646,
+    "power_kw": 50.0,
+    "corridor_or_area": "Shell Station, near Karachi Toll Plaza, M-9",
+    "operator": "Shell"
+  },
+  {
+    "name": "Shell Recharge – DHA Phase 5",
+    "city": "Karachi",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 24.817789,
+    "lon": 67.065564,
+    "power_kw": 180.0,
+    "corridor_or_area": "DHA Phase 5",
+    "operator": "Shell Pakistan"
+  },
+  {
+    "name": "Shell Recharge – Creek Vista, DHA Phase 8",
+    "city": "Karachi",
+    "charger_type": "DC Fast CCS2/CHAdeMO",
+    "lat": 24.778379,
+    "lon": 67.087767,
+    "power_kw": 50.0,
+    "corridor_or_area": "Shell Creek Vista, DHA Phase 8",
+    "operator": "Shell Pakistan"
+  },
+  {
+    "name": "Hubco Green Limited - Ocean Mall",
+    "city": "Karachi",
+    "charger_type": "DC Fast CCS2",
+    "lat": 24.823823,
+    "lon": 67.032966,
+    "power_kw": 30.0,
+    "corridor_or_area": "3 Road, Askari 2 Block 9 Cantonment",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Dolmen Mall – Clifton",
+    "city": "Karachi",
+    "charger_type": "AC Type 2",
+    "lat": 24.802132,
+    "lon": 67.030019,
+    "power_kw": 22.0,
+    "corridor_or_area": "Dolmen Mall, Clifton",
+    "operator": "Dolmen Mall"
+  },
+  {
+    "name": "GO Petroleum – Libra Autos",
+    "city": "Karachi",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 24.853878,
+    "lon": 67.026828,
+    "power_kw": 160.0,
+    "corridor_or_area": "Civil Lines",
+    "operator": "GO Petroleum"
+  },
+  {
+    "name": "Shell Recharge - Askari 4",
+    "city": "Karachi",
+    "charger_type": "DC Fast CCS2",
+    "lat": 24.900389,
+    "lon": 67.116811,
+    "power_kw": 50.0,
+    "corridor_or_area": "Gulistan-e-Johar, Rashid Minhas Rd, next to McDonalds",
+    "operator": "Shell Pakistan"
+  },
+  {
+    "name": "Al-Madina CNG Station – M-9 Nooriabad",
+    "city": "Nooriabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 25.178509,
+    "lon": 67.807349,
+    "power_kw": 50.0,
+    "corridor_or_area": "M-9 Motorway, Nooriabad",
+    "operator": "Al-Madina CNG"
+  },
+  {
+    "name": "Hubco Green Limited - PSO Al Falah",
+    "city": "Hyderabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 25.416212,
+    "lon": 68.338941,
+    "power_kw": 60.0,
+    "corridor_or_area": "Hyderabad Bypass, Bhittai Town Gate",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Hubco Green Limited - PSO New Ali",
+    "city": "Moro",
+    "charger_type": "DC Fast CCS2",
+    "lat": 26.690475,
+    "lon": 68.025842,
+    "power_kw": 60.0,
+    "corridor_or_area": "New Ali Trucking Station PSO, National Highway",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Hubco Green Limited - PSO Bedal",
+    "city": "Sukkur",
+    "charger_type": "DC Fast CCS2",
+    "lat": 27.668474,
+    "lon": 68.929555,
+    "power_kw": 60.0,
+    "corridor_or_area": "Saleh Pat Rd, near The Police Post Aliwahn",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Shangrila hotel & resort",
+    "city": "Murree",
+    "charger_type": "AC CCS2",
+    "lat": 33.898409,
+    "lon": 73.378867,
+    "power_kw": 7.0,
+    "corridor_or_area": "Lawrence College Road, Adjacent to Punjab House، Murree Bypass, Murree, 47150, Pakistan",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "A-Charge by Dewan Motors, Bhera North Bound",
+    "city": "Bhera North",
+    "charger_type": "DC Fast CCS2",
+    "lat": 32.453581,
+    "lon": 72.885863,
+    "power_kw": 0.0,
+    "corridor_or_area": "FV3P+GCP, Lahore - Islamabad Mtwy, Bhera, 40540, Pakistan",
+    "operator": "A-Charge"
+  },
+  {
+    "name": "Hubco Green Limited - Attock Petroleum Hakla (South Bound)",
+    "city": "Hakla",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.631973,
+    "lon": 72.841835,
+    "power_kw": 120.0,
+    "corridor_or_area": "Islamabad-Peshawar Motorway",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Go Green Avenue i-9/3",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.663036,
+    "lon": 73.057141,
+    "power_kw": 120.0,
+    "corridor_or_area": "I-9/3, Islamabad",
+    "operator": "Go Green Avenue"
+  },
+  {
+    "name": "Premier Inn Grand Gulberg",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.501845,
+    "lon": 74.34508,
+    "power_kw": 7.0,
+    "corridor_or_area": "33/A Block G, Gulberg III",
+    "operator": "Premier Inn"
+  },
+  {
+    "name": "Go Green Avenue – Centaurus Mall B2",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.707578,
+    "lon": 73.049354,
+    "power_kw": 0.0,
+    "corridor_or_area": "Centaurus Mall, basement parking B2",
+    "operator": "Go Green Avenue"
+  },
+  {
+    "name": "Hubco Green Limited -  PSO Multan Service Area (South Bound)",
+    "city": "Multan",
+    "charger_type": "DC Fast CCS2",
+    "lat": 29.994711,
+    "lon": 71.387882,
+    "power_kw": 60.0,
+    "corridor_or_area": "Multan Sukkur Motorway",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Hubco Green Limited -  PSO Multan Service Area (North Bound)",
+    "city": "Multan",
+    "charger_type": "DC Fast CCS2",
+    "lat": 29.996751,
+    "lon": 71.386223,
+    "power_kw": 60.0,
+    "corridor_or_area": "Shershah PSO Petrol Pump M5",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Hubco Green Limited - Attock Petrol Pump F11 Markaz",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.685294,
+    "lon": 72.985694,
+    "power_kw": 60.0,
+    "corridor_or_area": "Hilal Rd, F-11 Markaz",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Vital-Canal Filling Station",
+    "city": "Lahore",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 31.461436,
+    "lon": 74.230892,
+    "power_kw": 240.0,
+    "corridor_or_area": "Mohlanwal Rd, near Doctors Society",
+    "operator": "Vital"
+  },
+  {
+    "name": "EV Charging – Peshawar Cantt",
+    "city": "Peshawar",
+    "charger_type": "DC Fast CCS2",
+    "lat": 34.010021,
+    "lon": 71.539201,
+    "power_kw": 60.0,
+    "corridor_or_area": "AH1, Defence Colony",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "OKLA West EVs",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.446802,
+    "lon": 74.280724,
+    "power_kw": 7.0,
+    "corridor_or_area": "404-E PIA Main Boulevard, PIA Housing Scheme",
+    "operator": "OKLA"
+  },
+  {
+    "name": "EV Station – North Karachi Industrial 12-D",
+    "city": "Karachi",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 24.969865,
+    "lon": 67.088587,
+    "power_kw": 240.0,
+    "corridor_or_area": "Sector 12-D, North Karachi Industrial Area",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Ali Baba CNG Filling Station",
+    "city": "Nooriabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 25.178756,
+    "lon": 67.801254,
+    "power_kw": 120.0,
+    "corridor_or_area": "Karachi-Hyderabad Motorway, Nooriabad",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Rashakai Service Area South (M-1)",
+    "city": "Rashakai",
+    "charger_type": "DC Fast CCS2",
+    "lat": 34.09222,
+    "lon": 72.069382,
+    "power_kw": 50.0,
+    "corridor_or_area": "M-1 Motorway, Rashakai service area",
+    "operator": "Attock Petroleum"
+  },
+  {
+    "name": "Mall of Lahore",
+    "city": "Lahore",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 31.529297,
+    "lon": 74.378724,
+    "power_kw": 180.0,
+    "corridor_or_area": "172 Tufail Rd, Cantt",
+    "operator": "Go Green Avenue"
+  },
+  {
+    "name": "Basilico by Sara – Lake City",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.369488,
+    "lon": 74.251188,
+    "power_kw": null,
+    "corridor_or_area": "Downtown, Block M2A Lake City",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "PSO Petrol Pump – Damthal",
+    "city": "Narowal",
+    "charger_type": "DC Fast CCS2",
+    "lat": 32.264111,
+    "lon": 74.891167,
+    "power_kw": 120.0,
+    "corridor_or_area": "Zafarwal Road, Damthal",
+    "operator": "PSO"
+  },
+  {
+    "name": "Total Parco EV Charger – Packages Mall",
+    "city": "Lahore",
+    "charger_type": "DC Fast Type 2/CCS2/CCS1/ChaDeMo",
+    "lat": 31.472976,
+    "lon": 74.355835,
+    "power_kw": 50.0,
+    "corridor_or_area": "Packages Mall",
+    "operator": "Total Parco"
+  },
+  {
+    "name": "Khattak Lodge Murree",
+    "city": "Murree",
+    "charger_type": "AC Socket",
+    "lat": 33.910092,
+    "lon": 73.400049,
+    "power_kw": null,
+    "corridor_or_area": "48 Bank Road",
+    "operator": "Khattak Lodge"
+  },
+  {
+    "name": "Haval Experience I-9/3",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.662623,
+    "lon": 73.057329,
+    "power_kw": null,
+    "corridor_or_area": "Plot 295-296, I-9/3",
+    "operator": "Haval"
+  },
+  {
+    "name": "EV Charging – Metro Safari Store",
+    "city": "Karachi",
+    "charger_type": "DC Fast CCS2",
+    "lat": 24.921482,
+    "lon": 67.105964,
+    "power_kw": 30.0,
+    "corridor_or_area": "Metro Safari Store",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "DoubleTree by Hilton Nathiagali",
+    "city": "Nathiagali",
+    "charger_type": "DC Fast CCS2",
+    "lat": 34.067742,
+    "lon": 73.400238,
+    "power_kw": 30.0,
+    "corridor_or_area": "Main Road, Nathia Gali",
+    "operator": "Kinetic"
+  },
+  {
+    "name": "Haval BAIC Kaira Motors",
+    "city": "Gujrat",
+    "charger_type": "DC Fast CCS2",
+    "lat": 32.58614,
+    "lon": 74.053001,
+    "power_kw": null,
+    "corridor_or_area": "GT Rd, opposite Pace Shopping Mall",
+    "operator": "Kaira Motors"
+  },
+  {
+    "name": "Total Wash Iqbal Filling Station",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.505434,
+    "lon": 74.349281,
+    "power_kw": 120.0,
+    "corridor_or_area": "Plot # 22, B1-C MM Alam Rd, Block C3,  Gulberg III",
+    "operator": "Total Parco"
+  },
+  {
+    "name": "Aramco EV Charger",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.460062,
+    "lon": 74.261068,
+    "power_kw": 60.0,
+    "corridor_or_area": "Sher Ali Rd, opposite Expo Center, Johar Town",
+    "operator": "Aramco"
+  },
+  {
+    "name": "PSO Neon Filling Station G-13/1",
+    "city": "Islamabad",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 33.640397,
+    "lon": 72.959854,
+    "power_kw": 150.0,
+    "corridor_or_area": "St 101, G-13/1",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Shell Recharge – Ghazi Road",
+    "city": "Lahore",
+    "charger_type": "DC Ultra-Fast CCS2/CHadeMo/TESLA",
+    "lat": 31.494481,
+    "lon": 74.418061,
+    "power_kw": 180.0,
+    "corridor_or_area": "FCV9+Q68, Ghazi Rd, Sector S DHA Phase 2, Lahore, Pakistan",
+    "operator": "Shell Pakistan"
+  },
+  {
+    "name": "Bilal Petroleum EV Charger",
+    "city": "Karachi",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 24.986182,
+    "lon": 67.209193,
+    "power_kw": 150.0,
+    "corridor_or_area": "X6P5+CVC, Karachi - Hyderabad Motorway, Malir Cantonment, Karachi, Pakistan",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Al Rakeeb Mansion",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.456751,
+    "lon": 74.365239,
+    "power_kw": 7.0,
+    "corridor_or_area": "Plot 231, 1 St 7, Block F Punjab Cooprative Housing Society Cantt, Lahore, 54000, Pakistan",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Mall VIII - Mumtaz City",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.582071,
+    "lon": 72.854096,
+    "power_kw": 120.0,
+    "corridor_or_area": "Plot #8, Mumtaz City",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Bhurban AC Charger",
+    "city": "Bhurban",
+    "charger_type": "AC Type 2",
+    "lat": 33.968211,
+    "lon": 73.462012,
+    "power_kw": 7.0,
+    "corridor_or_area": "Behind Kundan Bazar Bhurban",
+    "operator": "Personal"
+  },
+  {
+    "name": "Bahawalnagar Private Raza Home AC Charger",
+    "city": "Bahawalnagar",
+    "charger_type": "AC Type 2",
+    "lat": 29.995449,
+    "lon": 73.245937,
+    "power_kw": 7.0,
+    "corridor_or_area": "Wukal Colony, Near MC Girls High School, Bahawalnagar",
+    "operator": "Personal"
+  },
+  {
+    "name": "Zainab Engineering EV Station",
+    "city": "Faisalabad",
+    "charger_type": "AC CCS2/GBT",
+    "lat": 31.405192,
+    "lon": 73.04389,
+    "power_kw": 7.0,
+    "corridor_or_area": "2-KM Jhang Road, near Gulfishan Morr, Opposite Opal One, Gulfishan Colony, Faisalabad, Pakistan",
+    "operator": "The Zainab Engineering"
+  },
+  {
+    "name": "MK Home Charger",
+    "city": "Karor Lal Eason",
+    "charger_type": "AC Type 2",
+    "lat": 31.222057,
+    "lon": 70.954231,
+    "power_kw": 7.0,
+    "corridor_or_area": "Lalazar Colony Ward No 5, Near Zeeshan School",
+    "operator": "Personal"
+  },
+  {
+    "name": "Omoda 11kW Charger - Mangla",
+    "city": "Mangla Cantt",
+    "charger_type": "AC Type 2",
+    "lat": 33.126367,
+    "lon": 73.612893,
+    "power_kw": 11.0,
+    "corridor_or_area": "2nd Avenue Mangla Cantt",
+    "operator": "Personal"
+  },
+  {
+    "name": "7kW Home Charger Tech Society",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.486627,
+    "lon": 74.279287,
+    "power_kw": 7.0,
+    "corridor_or_area": "189B, Tech Society, Lahore",
+    "operator": "Personal"
+  },
+  {
+    "name": "CITA Home Charger",
+    "city": "Islamabad",
+    "charger_type": "AC Type 2",
+    "lat": 33.692184,
+    "lon": 72.833595,
+    "power_kw": 7.0,
+    "corridor_or_area": "House 158,  Street 10, Block B, Islamabad",
+    "operator": "Personal"
+  },
+  {
+    "name": "Din Mahar EV Charger",
+    "city": "Daharki",
+    "charger_type": "AC Type 2",
+    "lat": 27.893773,
+    "lon": 69.755148,
+    "power_kw": 7.0,
+    "corridor_or_area": "8 No Din Muhammad Mahar",
+    "operator": "Personal"
+  },
+  {
+    "name": "Awan House EV Charger",
+    "city": "Jhelum",
+    "charger_type": "AC Type 2",
+    "lat": 32.949307,
+    "lon": 73.719893,
+    "power_kw": 7.0,
+    "corridor_or_area": "Islampura, Jhelum",
+    "operator": "Personal"
+  },
+  {
+    "name": "DOHS Phase 1 EV Charger",
+    "city": "Karachi",
+    "charger_type": "AC Type 2",
+    "lat": 24.957058,
+    "lon": 67.18674,
+    "power_kw": 7.0,
+    "corridor_or_area": "House No. 713, St.4, Phase 1, Malir Cantt, Karachi.",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "SN Home Charger",
+    "city": "Rawalpindi",
+    "charger_type": "AC Type 2",
+    "lat": 33.546483,
+    "lon": 73.116704,
+    "power_kw": 7.0,
+    "corridor_or_area": "H# 75, St 7, Executive Lodges, Bahria Ph3",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Tayyab Home EV Charger",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.516303,
+    "lon": 74.257956,
+    "power_kw": 7.0,
+    "corridor_or_area": "N Block, Sabzazar  Scheme",
+    "operator": "Personal"
+  },
+  {
+    "name": "BYD Charger Gujranwala",
+    "city": "Gujranwala",
+    "charger_type": "AC Type 2",
+    "lat": 32.211615,
+    "lon": 74.165202,
+    "power_kw": 7.0,
+    "corridor_or_area": "Tariq Colony, Mughal Street",
+    "operator": "Personal"
+  },
+  {
+    "name": "Bahria Paradise EV Charging",
+    "city": "Karachi",
+    "charger_type": "AC Type 2",
+    "lat": 25.052311,
+    "lon": 67.352767,
+    "power_kw": 3.5,
+    "corridor_or_area": "Villa No.17, Street 24, Bahria Paradise",
+    "operator": "Personal"
+  },
+  {
+    "name": "Root Charging Point",
+    "city": "Rawalpindi",
+    "charger_type": "AC Type 2",
+    "lat": 33.552812,
+    "lon": 73.127114,
+    "power_kw": 7.0,
+    "corridor_or_area": "House No. 82, St No. 04, Phase No. 5, Bahria Town",
+    "operator": "Personal"
+  },
+  {
+    "name": "AC Home Charger",
+    "city": "Islamabad",
+    "charger_type": "AC Type 2",
+    "lat": 33.547787,
+    "lon": 73.11519,
+    "power_kw": 7.0,
+    "corridor_or_area": "Executive Lodge No-10, Street-1A, Executive Lodges, Phase-3, Bahria Town, Islamabad",
+    "operator": "Personal"
+  },
+  {
+    "name": "Sialkot AC Home Charger",
+    "city": "Sialkot",
+    "charger_type": "AC Type 2",
+    "lat": 32.509711,
+    "lon": 74.558119,
+    "power_kw": 11.0,
+    "corridor_or_area": "Mirza Abdul Rauf Road, Sialkot Cantt, Saddar Bazaar, behind Cantt Police Station",
+    "operator": "Personal"
+  },
+  {
+    "name": "D12 Home Charger",
+    "city": "Islamabad",
+    "charger_type": "AC Type 2",
+    "lat": 33.696226,
+    "lon": 72.940392,
+    "power_kw": 7.0,
+    "corridor_or_area": "1267, Street 74, D12/1",
+    "operator": "Personal"
+  },
+  {
+    "name": "Hubco Green Limited - Painsra Service Area M-4 (North Bound)",
+    "city": "Painsra",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.349438,
+    "lon": 72.797188,
+    "power_kw": 120.0,
+    "corridor_or_area": "Dandewal (North Bound), Faisalabad - Multan Motorway M-4",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "Hubco Green Limited - Painsra Service Area M-4 (South Bound)",
+    "city": "Painsra",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.348719,
+    "lon": 72.798348,
+    "power_kw": 120.0,
+    "corridor_or_area": "Dandewal (S), Faisalabad - Multan Motorway M-4",
+    "operator": "Hubco Green"
+  },
+  {
+    "name": "National Filling Station AC Charger",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.588407,
+    "lon": 74.42356,
+    "power_kw": 7.0,
+    "corridor_or_area": "GT Road Islam Park Station",
+    "operator": "Personal"
+  },
+  {
+    "name": "Ibtisam’s Home Charger",
+    "city": "Lahore",
+    "charger_type": "AC Type 1 (SAE J1772)/Type 2",
+    "lat": 31.508345,
+    "lon": 74.320878,
+    "power_kw": 3.3,
+    "corridor_or_area": "Madina Street, Ahmad Block, Garden Town",
+    "operator": "Personal"
+  },
+  {
+    "name": "JAC Sialkot City Motors 30kW DC Charger",
+    "city": "Sialkot",
+    "charger_type": "DC Fast CCS2",
+    "lat": 32.489925,
+    "lon": 74.474716,
+    "power_kw": 30.0,
+    "corridor_or_area": "Novel More, Near Rajco Factory, Wazirabad Road, Sialkot",
+    "operator": "Go Green Avenue"
+  },
+  {
+    "name": "Haval Flagship Motors Karachi",
+    "city": "Karachi",
+    "charger_type": "DC Fast CCS2",
+    "lat": 24.843669,
+    "lon": 67.147233,
+    "power_kw": 30.0,
+    "corridor_or_area": "3, Sector 27 Landhi Town, Karachi, Pakistan",
+    "operator": "Go Green"
+  },
+  {
+    "name": "Tehzeeb EV Charging Point",
+    "city": "Toba Tek Singh",
+    "charger_type": "AC Type 2",
+    "lat": 31.003437,
+    "lon": 72.462505,
+    "power_kw": 7.0,
+    "corridor_or_area": "Tehzeeb Marquee, Main Jhang - Toba Tek Singh Road",
+    "operator": "Personal"
+  },
+  {
+    "name": "Luxus Naran",
+    "city": "Naran",
+    "charger_type": "AC Type 2",
+    "lat": 34.907263,
+    "lon": 73.652516,
+    "power_kw": 7.0,
+    "corridor_or_area": "WM43+W22, bypass, Naran, Pakistan",
+    "operator": "Luxus Naran"
+  },
+  {
+    "name": "F-8/3 Islamabad Home Charger",
+    "city": "Islamabad",
+    "charger_type": "AC Type 2",
+    "lat": 33.717121,
+    "lon": 73.040205,
+    "power_kw": 22.0,
+    "corridor_or_area": "H#8A, St 4, F-8/3",
+    "operator": "Personal"
+  },
+  {
+    "name": "Shakir Petroleum Service EV Charger",
+    "city": "Depalpur",
+    "charger_type": "AC Type 2",
+    "lat": 30.677014,
+    "lon": 73.671484,
+    "power_kw": 7.0,
+    "corridor_or_area": "Rizvi Chowk, Depalpur-Kasur Road",
+    "operator": "Shakir Petroleum Service"
+  },
+  {
+    "name": "KDA Scheme Home Charger",
+    "city": "Karachi",
+    "charger_type": "AC Type 2",
+    "lat": 24.885607,
+    "lon": 67.084596,
+    "power_kw": 7.0,
+    "corridor_or_area": "A-10, KDA Scheme No 1, Amir Khusro Road",
+    "operator": "Personal"
+  },
+  {
+    "name": "G16 Home Charger",
+    "city": "Islamabad",
+    "charger_type": "AC CCS2",
+    "lat": 33.625864,
+    "lon": 72.916551,
+    "power_kw": 7.0,
+    "corridor_or_area": "G-16/4,Islamabad",
+    "operator": "Personal"
+  },
+  {
+    "name": "Caltex EV Charger Karachi",
+    "city": "Karachi",
+    "charger_type": "DC Fast CCS2",
+    "lat": 24.89369,
+    "lon": 66.988414,
+    "power_kw": 120.0,
+    "corridor_or_area": "E, VXVQ+F9F, 32B, Sindh Industrial Trading Estate",
+    "operator": "Caltex"
+  },
+  {
+    "name": "Kallar Kahar Service Area – North Bound",
+    "city": "Kallar Kahar",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 32.769336,
+    "lon": 72.719046,
+    "power_kw": 360.0,
+    "corridor_or_area": "M-2 Motorway, Kallar Kahar",
+    "operator": "NHA EV Network"
+  },
+  {
+    "name": "Chan EV Charging Station Bhera",
+    "city": "Bhera",
+    "charger_type": "DC Fast CCS2/CHadeMo",
+    "lat": 32.462802,
+    "lon": 72.883053,
+    "power_kw": 120.0,
+    "corridor_or_area": "FV7M+6HW Interchange, Bhera, Pakistan",
+    "operator": "Chan EV"
+  },
+  {
+    "name": "AL-Ghani Petroleum 1 (North Bound)",
+    "city": "Kharian",
+    "charger_type": "AC Type 2",
+    "lat": 32.750321,
+    "lon": 73.914043,
+    "power_kw": 7.0,
+    "corridor_or_area": "Chak Pirana, Kharian",
+    "operator": "Al Ghani Petroleum"
+  },
+  {
+    "name": "AL-Ghani Petroleum 2 (South Bound)",
+    "city": "Kharian",
+    "charger_type": "AC Type 2",
+    "lat": 32.749066,
+    "lon": 73.916157,
+    "power_kw": 7.0,
+    "corridor_or_area": "Chak Pirana Kharian",
+    "operator": "AL-Ghani Petroleum"
+  },
+  {
+    "name": "Defense VIP Block AC Charger",
+    "city": "Vehari",
+    "charger_type": "AC Type 2",
+    "lat": 30.055622,
+    "lon": 72.373051,
+    "power_kw": 7.0,
+    "corridor_or_area": "House No 761, Defense VIP Block",
+    "operator": "Personal"
+  },
+  {
+    "name": "Bin Rashid AC Charger",
+    "city": "Faisalabad",
+    "charger_type": "AC Type 2",
+    "lat": 31.444649,
+    "lon": 73.174552,
+    "power_kw": 7.0,
+    "corridor_or_area": "Park 4, Ayesha Block, Abdullah Gardens",
+    "operator": "Personal"
+  },
+  {
+    "name": "Suzuki Gujar Khan Motors",
+    "city": "Gujar Khan",
+    "charger_type": "DC Fast CCS2",
+    "lat": 33.286684,
+    "lon": 73.278696,
+    "power_kw": 30.0,
+    "corridor_or_area": "Main G.T. Rd, near Majeed Morh",
+    "operator": "Go Green"
+  },
+  {
+    "name": "JSE Home AC Charger",
+    "city": "Faisalabad",
+    "charger_type": "AC Type 2",
+    "lat": 31.414473,
+    "lon": 73.104019,
+    "power_kw": 7.0,
+    "corridor_or_area": "JSE House, 194-A, People's Colony 1",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Urban Energy",
+    "city": "Karachi",
+    "charger_type": "AC Type 2",
+    "lat": 24.930431,
+    "lon": 67.203699,
+    "power_kw": 7.0,
+    "corridor_or_area": "Edhi Shopping Complex X20 Malir Cantt",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Moon Charging Station",
+    "city": "Pakpattan",
+    "charger_type": "AC Type 2",
+    "lat": 30.431239,
+    "lon": 73.287903,
+    "power_kw": 7.0,
+    "corridor_or_area": "Malkahans, Near Mozum Chowk, District Pakpattan",
+    "operator": "Moon Charging Station"
+  },
+  {
+    "name": "PSO Fuel Station (Khurshid Akbar)",
+    "city": "Sialkot",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 32.474882,
+    "lon": 74.322776,
+    "power_kw": 160.0,
+    "corridor_or_area": "F8GC+2WG, Sialkot - Wazirabad Dual Carriageway, Sambrial,",
+    "operator": "CITA Pakistan"
+  },
+  {
+    "name": "Mian Home EV Charger",
+    "city": "Sargodha",
+    "charger_type": "AC Type 2",
+    "lat": 32.04028,
+    "lon": 72.706022,
+    "power_kw": 7.0,
+    "corridor_or_area": "house #114 National Town  Faislabad road Sargodha",
+    "operator": "Personal"
+  },
+  {
+    "name": "Electric Bike Charging Point",
+    "city": "Lahore",
+    "charger_type": "AC",
+    "lat": 31.46168,
+    "lon": 74.322761,
+    "power_kw": 2.0,
+    "corridor_or_area": "Main Maulana Shaukat Ali Road , Opposite A1 Society Gate",
+    "operator": "Electric Bike Charging Point"
+  },
+  {
+    "name": "PSO N-95 Alladhand, Dheri",
+    "city": "Landakay",
+    "charger_type": "DC Fast CCS2",
+    "lat": 34.649033,
+    "lon": 72.090691,
+    "power_kw": 90.0,
+    "corridor_or_area": "N95, Landakay, Khyber Pakhtoonkhwa, Pakistan",
+    "operator": "PSO"
+  },
+  {
+    "name": "Sahiwal Tractor House AC Charger",
+    "city": "Sahiwal",
+    "charger_type": "AC Type 2",
+    "lat": 30.636305,
+    "lon": 73.118392,
+    "power_kw": 7.0,
+    "corridor_or_area": "Green Agri Mall",
+    "operator": "Sahiwal Tractor House"
+  },
+  {
+    "name": "Basilico by Sara - Gulberg",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.518614,
+    "lon": 74.354214,
+    "power_kw": 11.0,
+    "corridor_or_area": "57-T, Block T Gulberg 2, Lahore, 54000, Pakistan",
+    "operator": "Multiline"
+  },
+  {
+    "name": "PSO DHA Multan",
+    "city": "Multan",
+    "charger_type": "DC Fast CCS2",
+    "lat": 30.293061,
+    "lon": 71.503605,
+    "power_kw": 120.0,
+    "corridor_or_area": "Main Jinnah Ave, DHA Multan",
+    "operator": "Solcraft"
+  },
+  {
+    "name": "BYD Pine Avenue",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.413704,
+    "lon": 74.249997,
+    "power_kw": 120.0,
+    "corridor_or_area": "BYD, Pine Avenue, Near Valencia Town",
+    "operator": "BYD Pakistam"
+  },
+  {
+    "name": "PSO Rehmat EV Charger",
+    "city": "Faisalabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.409864,
+    "lon": 73.108353,
+    "power_kw": 120.0,
+    "corridor_or_area": "Chen One Rd, off at PSO, D Ground Block B People's Colony No 1",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Aziz Light & Solar EV Charger",
+    "city": "Khairpur",
+    "charger_type": "DC Fast CCS2",
+    "lat": 27.537515,
+    "lon": 68.717506,
+    "power_kw": 60.0,
+    "corridor_or_area": "Main Bypass, Shah Hussain, Pakistan",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Amin Hotel EV Charger",
+    "city": "Peshawar",
+    "charger_type": "AC Type 2",
+    "lat": 34.0155,
+    "lon": 71.582423,
+    "power_kw": 7.0,
+    "corridor_or_area": "Amin Hotel, GT Rd, Hashtnagri",
+    "operator": "Amin Hotel"
+  },
+  {
+    "name": "Usmani House EV Charger",
+    "city": "Sargodha",
+    "charger_type": "AC CCS2",
+    "lat": 32.068466,
+    "lon": 72.681013,
+    "power_kw": 7.0,
+    "corridor_or_area": "3M9J+9CJ Sargodha, Pakistan",
+    "operator": "Personal"
+  },
+  {
+    "name": "DHA Phase 4 Home Charger (Free of Cost)",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.458719,
+    "lon": 74.388622,
+    "power_kw": 7.0,
+    "corridor_or_area": "33HH, Phase 4,  DHA",
+    "operator": "Personal"
+  },
+  {
+    "name": "Shah's Home EV Charger",
+    "city": "Lahore",
+    "charger_type": "AC CCS2/ChaDeMo",
+    "lat": 31.386128,
+    "lon": 74.167148,
+    "power_kw": 21.0,
+    "corridor_or_area": "30/5, Canal View Residency, Sector A, Bahria Town",
+    "operator": "Personal"
+  },
+  {
+    "name": "Habib House EV Charger (Free of Cost)",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.522384,
+    "lon": 74.3365,
+    "power_kw": 7.0,
+    "corridor_or_area": "Habib House, 27-C, Ch. Zahoor Elahi Road, Gulberg 2",
+    "operator": "Personal"
+  },
+  {
+    "name": "Changan Auto Rahim Yar Khan",
+    "city": "Rahim Yar khan",
+    "charger_type": "DC Fast CCS2",
+    "lat": 28.430299,
+    "lon": 70.239327,
+    "power_kw": 30.0,
+    "corridor_or_area": "Shahbaz Pur Road",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Bufferzone 15-A5 Home Charger",
+    "city": "Karachi",
+    "charger_type": "AC Type 2",
+    "lat": 24.951135,
+    "lon": 67.065849,
+    "power_kw": 7.0,
+    "corridor_or_area": "A96 Sector 15-A/5 Bufferzone",
+    "operator": "Personal"
+  },
+  {
+    "name": "Home Charger Shabaz Block",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.488664,
+    "lon": 74.269268,
+    "power_kw": 7.0,
+    "corridor_or_area": "Shabaz Block, Mustafa Town",
+    "operator": "Personal"
+  },
+  {
+    "name": "Multan Cantt Home Charger",
+    "city": "Multan",
+    "charger_type": "AC Type 2",
+    "lat": 30.187288,
+    "lon": 71.429649,
+    "power_kw": 7.0,
+    "corridor_or_area": "48/2 Qasim Road Multan Cantt Multan",
+    "operator": "Personal"
+  },
+  {
+    "name": "Sun Power Solar EV Charger",
+    "city": "Sahiwal",
+    "charger_type": "AC Type 2",
+    "lat": 30.683863,
+    "lon": 73.071655,
+    "power_kw": 22.0,
+    "corridor_or_area": "M3MF+HPG, Ganj Shakar Colony",
+    "operator": "Sun Power Solar"
+  },
+  {
+    "name": "Skyline Tower AC & DC Charger Sargodha",
+    "city": "Sargodha",
+    "charger_type": "DC Fast CCS2/CHadeMo/CCS1/Type 2",
+    "lat": 32.052573,
+    "lon": 72.703986,
+    "power_kw": 20.0,
+    "corridor_or_area": "3P33+2H Sargodha, Pakistan",
+    "operator": "Skyline Tower"
+  },
+  {
+    "name": "Eagle City Home Charger",
+    "city": "Sargodha",
+    "charger_type": "AC Type 2",
+    "lat": 32.045009,
+    "lon": 72.70332,
+    "power_kw": 7.0,
+    "corridor_or_area": "2PW3+3C4 Sargodha, Pakistan",
+    "operator": "Personal"
+  },
+  {
+    "name": "Inverex EV Charger",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.468267,
+    "lon": 74.307014,
+    "power_kw": 60.0,
+    "corridor_or_area": "Plot 801 Faisal, Block C Town",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "GAC Home Charger",
+    "city": "Lahore",
+    "charger_type": "AC Type 2",
+    "lat": 31.369529,
+    "lon": 74.190171,
+    "power_kw": 7.0,
+    "corridor_or_area": "490, Tulip Block, Street 13,  Bahria town",
+    "operator": "Personal"
+  },
+  {
+    "name": "Punjab Filling EV Charger",
+    "city": "Faisalabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.392072,
+    "lon": 73.118485,
+    "power_kw": 120.0,
+    "corridor_or_area": "94R9+RGR, Rachna Town",
+    "operator": "Star Charge"
+  },
+  {
+    "name": "Green Filling Station (Total Parco) EV Charger",
+    "city": "Mandi Bahauddin",
+    "charger_type": "DC Fast CCS2",
+    "lat": 32.547138,
+    "lon": 73.463371,
+    "power_kw": 80.0,
+    "corridor_or_area": "Sohawa Diloana, Sargodha Rd",
+    "operator": "Orbit Energy"
+  },
+  {
+    "name": "Shell Amanat & Hassan Zahid",
+    "city": "Khurrianwala",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.50403,
+    "lon": 73.270935,
+    "power_kw": 30.0,
+    "corridor_or_area": "G73C+J97",
+    "operator": "Nextera"
+  },
+  {
+    "name": "Total Al Quraish Filling Station",
+    "city": "Faisalabad",
+    "charger_type": "DC Fast CCS2/Type 2",
+    "lat": 31.648098,
+    "lon": 73.224271,
+    "power_kw": 120.0,
+    "corridor_or_area": "Total Parco Petrol Pump, Expressway, FIEDMC",
+    "operator": "Electrify Pakistan"
+  },
+  {
+    "name": "Hassan Shareef Home Charger",
+    "city": "Karor Lal Esan",
+    "charger_type": "AC Type 2",
+    "lat": 31.203624,
+    "lon": 71.070816,
+    "power_kw": 7.0,
+    "corridor_or_area": "Hassan Shareef Indus, Karor-Fatehpur Road",
+    "operator": "Personal"
+  },
+  {
+    "name": "Kohistan Enclave Home Charger",
+    "city": "Wah Cantt",
+    "charger_type": "AC Type 2",
+    "lat": 33.768229,
+    "lon": 72.71373,
+    "power_kw": 7.0,
+    "corridor_or_area": "House # E-358, Kohistan Enclave, Block-E, Street 11",
+    "operator": "Personal"
+  },
+  {
+    "name": "Red Clay F/S Total Parco",
+    "city": "Multan",
+    "charger_type": "DC Fast CCS2",
+    "lat": 30.190666,
+    "lon": 71.441489,
+    "power_kw": 120.0,
+    "corridor_or_area": "2 Nusrat Road, Near S.P, Chowk, Multan Cantonment",
+    "operator": "Total Parco"
+  },
+  {
+    "name": "Shell Indus Filling Station",
+    "city": "Dadu",
+    "charger_type": "DC Fast CCS2",
+    "lat": 26.765108,
+    "lon": 67.763262,
+    "power_kw": 30.0,
+    "corridor_or_area": "Indus, Main Indus Highway, Highway",
+    "operator": "Shell Pakistan"
+  },
+  {
+    "name": "OTO EV Charger",
+    "city": "Lahore",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 31.353953,
+    "lon": 74.372846,
+    "power_kw": 180.0,
+    "corridor_or_area": "Lahore – Kasur Rd, Old Kahna",
+    "operator": "OTO"
+  },
+  {
+    "name": "GWM Society - Khalid Bin Waleed",
+    "city": "Karachi",
+    "charger_type": "DC Fast CCS2",
+    "lat": 24.872838,
+    "lon": 67.055608,
+    "power_kw": 40.0,
+    "corridor_or_area": "Plot # 154–A, 154D Block 2 P.E.C.H.S, Khalid Bin Waleed Road",
+    "operator": "GWM"
+  },
+  {
+    "name": "Rashid Petroleum Services",
+    "city": "Khawaja Arif",
+    "charger_type": "AC Type 2",
+    "lat": 30.470414,
+    "lon": 73.05389,
+    "power_kw": 7.0,
+    "corridor_or_area": "F3C3+6J",
+    "operator": "Rashid Petroleum Services"
+  },
+  {
+    "name": "The imperial by Grand EV Charger",
+    "city": "Multan",
+    "charger_type": "AC Type 2",
+    "lat": 30.242027,
+    "lon": 71.520277,
+    "power_kw": 7.0,
+    "corridor_or_area": "6GRC+R46, PSIC Employees Housing Scheme",
+    "operator": "Personal"
+  },
+  {
+    "name": "Civic EV Charging Station",
+    "city": "Faisalabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.466882,
+    "lon": 73.19027,
+    "power_kw": 120.0,
+    "corridor_or_area": "Lahore - Sheikhupura - Faisalabad Rd, Opposite Paradise Valley, Near Gatt Wala Pull, Civic Center",
+    "operator": "Civic EV Charging Station"
+  },
+  {
+    "name": "Go Green Avenue - Hascol DHA Phase 2",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.474921,
+    "lon": 74.404004,
+    "power_kw": 120.0,
+    "corridor_or_area": "Khayaban-e-Jinnah, Sector U, DHA Phase 2",
+    "operator": "Go Green Avenue"
+  },
+  {
+    "name": "Shell Star Filling Station",
+    "city": "Dadu",
+    "charger_type": "DC Fast CCS2",
+    "lat": 26.711293,
+    "lon": 67.7511,
+    "power_kw": 30.0,
+    "corridor_or_area": "PQ62+G96",
+    "operator": "Inverex EV"
+  },
+  {
+    "name": "SDH405 Home Charger",
+    "city": "Karachi",
+    "charger_type": "AC Type 2",
+    "lat": 24.948406,
+    "lon": 67.178999,
+    "power_kw": 2.8,
+    "corridor_or_area": "SDH 405 Street 23, Falcon Complex, New Malir",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "BYD Home Charger Chiniot",
+    "city": "Chiniot",
+    "charger_type": "AC Type 2",
+    "lat": 31.66958,
+    "lon": 73.011378,
+    "power_kw": 7.0,
+    "corridor_or_area": "6km Faisalabad Road, Near Green Marque",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Landmark III EV Charging Station",
+    "city": "Islamabad",
+    "charger_type": "AC Type 2",
+    "lat": 33.639043,
+    "lon": 72.984596,
+    "power_kw": 22.0,
+    "corridor_or_area": "Landmark III Building, Opposite NUST University, Gate No. 6, Main Sirinagar Highway, Sector H13",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Sona Chandi EV Charger",
+    "city": "Bahawalpur",
+    "charger_type": "DC Fast CCS2",
+    "lat": 29.381492,
+    "lon": 71.628218,
+    "power_kw": 30.0,
+    "corridor_or_area": "Near Azam Chowk, Old Bypass",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Iqra EV Charging Station",
+    "city": "Sahiwal",
+    "charger_type": "AC Type 2",
+    "lat": 30.684024,
+    "lon": 73.083974,
+    "power_kw": 22.0,
+    "corridor_or_area": "Arra Tulla Road",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Hamsafar II Shell EV Charger",
+    "city": "Multan",
+    "charger_type": "DC Fast CCS2",
+    "lat": 30.166673,
+    "lon": 71.464568,
+    "power_kw": 60.0,
+    "corridor_or_area": "Suraj Kund Road",
+    "operator": "Shell Pakistan"
+  },
+  {
+    "name": "Tesla Mumtaz City EV Charger",
+    "city": "Islamabad",
+    "charger_type": "DC Fast CCS2/CHadeMo",
+    "lat": 33.586453,
+    "lon": 72.859142,
+    "power_kw": 120.0,
+    "corridor_or_area": "Tesla Arcade, Fatima Jinnah Rd, Mumtaz City",
+    "operator": "Tesla Pakistan"
+  },
+  {
+    "name": "Sial Service Area – South Bound (M-2)",
+    "city": "Sial",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 31.971072,
+    "lon": 73.112682,
+    "power_kw": 240.0,
+    "corridor_or_area": "M-2 Motorway, Sial Service Area",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Attock Petrol – New Blue Area",
+    "city": "Islamabad",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 33.695789,
+    "lon": 73.030963,
+    "power_kw": 180.0,
+    "corridor_or_area": "M2WJ+96C New Blue Area, G 9/3 G-9",
+    "operator": "Attock Petroleum"
+  },
+  {
+    "name": "Total Parco F/S River Crossing",
+    "city": "Wazirabad",
+    "charger_type": "DC Fast CCS2",
+    "lat": 32.477783,
+    "lon": 74.092787,
+    "power_kw": 120.0,
+    "corridor_or_area": "F3HV+9C",
+    "operator": "Total Parco"
+  },
+  {
+    "name": "Shell Recharge - Al Hamra",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.452958,
+    "lon": 74.255035,
+    "power_kw": 120.0,
+    "corridor_or_area": "F733+5WC, Al Hamra Town",
+    "operator": "Shell Recharge"
+  },
+  {
+    "name": "Suraj EV Charging Station",
+    "city": "Abdul Hakeem",
+    "charger_type": "DC Fast CCS2",
+    "lat": 30.560556,
+    "lon": 72.085823,
+    "power_kw": 120.0,
+    "corridor_or_area": "H36M+F34 Jaladiagarh",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Mall of Faisalabad EV Charger",
+    "city": "Faisalabad",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 31.438182,
+    "lon": 73.137998,
+    "power_kw": 160.0,
+    "corridor_or_area": "Chak 208 Rd, Zia Colony Nasar Ullah Khan Town",
+    "operator": "CITA"
+  },
+  {
+    "name": "Saadi Town Home Charger",
+    "city": "Karachi",
+    "charger_type": "AC Type 2",
+    "lat": 24.968723,
+    "lon": 67.175929,
+    "power_kw": 7.0,
+    "corridor_or_area": "Block 5, Saadi Town",
+    "operator": "Personal"
+  },
+  {
+    "name": "Smart Solar EV Charger",
+    "city": "Lahore",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.456541,
+    "lon": 74.280034,
+    "power_kw": 120.0,
+    "corridor_or_area": "Smart Solar 497 - A block , Revenue Employees Coperative Housing Society, Johar Town, Near Hockey Stadium and LDA Offices",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Bismillah CNG EV Charging Station",
+    "city": "Karachi",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 24.837651,
+    "lon": 67.120244,
+    "power_kw": 160.0,
+    "corridor_or_area": "Sector 23 Korangi, Karachi, Pakistan",
+    "operator": "Solcraft"
+  },
+  {
+    "name": "PSO Bhera North Bound",
+    "city": "Bhera",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 32.454615,
+    "lon": 72.885684,
+    "power_kw": 180.0,
+    "corridor_or_area": "FV3P+GCP, Lahore - Islamabad Mtwy, Bhera, 40540, Pakistan",
+    "operator": "A-Charge"
+  },
+  {
+    "name": "Sehgal Motorsports EV Charging Station",
+    "city": "Islamabad",
+    "charger_type": "DC Ultra-Fast CCS2/CHadeMo",
+    "lat": 33.532778,
+    "lon": 73.128549,
+    "power_kw": 180.0,
+    "corridor_or_area": "Al Raas Mall opp. DHA 2, Gate No.1, GT Rd, Islamabad",
+    "operator": "A-Charge"
+  },
+  {
+    "name": "Sukheki Rest Area Southbound",
+    "city": "Sukheki",
+    "charger_type": "DC Ultra-Fast CCS2",
+    "lat": 31.909694,
+    "lon": 73.569316,
+    "power_kw": 360.0,
+    "corridor_or_area": "WH59+WC5, Lahore - Islamabad Mtwy, AH1, Hafizabad, Pakistan",
+    "operator": "Go Green Avenue"
+  },
+  {
+    "name": "Eco-Drive EV Charging Station",
+    "city": "Sialkot",
+    "charger_type": "DC Fast CCS2",
+    "lat": 32.511962,
+    "lon": 74.573732,
+    "power_kw": 120.0,
+    "corridor_or_area": "Sialkot Cantonment, Sialkot, 51480, Pakistan",
+    "operator": "Unlisted"
+  },
+  {
+    "name": "Cheesy Spot EV Charging Station",
+    "city": "Phool Nagar",
+    "charger_type": "DC Fast CCS2",
+    "lat": 31.173701,
+    "lon": 73.92218,
+    "power_kw": 30.0,
+    "corridor_or_area": "Morr, opposite PSO Pump Khanke, Phool Nagar, 55201, Pakistan",
+    "operator": "Go Green Avenue"
+  },
+  {
+    "name": "Pakistan Today e-Bike Charger",
+    "city": "Lahore",
+    "charger_type": "AC",
+    "lat": 31.558921,
+    "lon": 74.323607,
+    "power_kw": 3.0,
+    "corridor_or_area": "4 Queen's Road, Mozang Chungi, Lahore, 54000, Pakistan",
+    "operator": "Z-Volta"
+  }
+]
