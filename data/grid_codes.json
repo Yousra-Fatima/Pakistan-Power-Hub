@@ -1,0 +1,38 @@
+[
+  {
+    "title": "NEPRA Grid Code 2023",
+    "authority": "NEPRA / System Operator",
+    "categories": ["Generators", "BESS", "HVDC", "Demand"],
+    "latest_version": "Grid Code 2023",
+    "url": "https://nepra.org.pk/Legal.php",
+    "paywalled": false,
+    "notes": "Sets technical connection and operating rules for transmission-connected generators, loads, and grid participants in Pakistan."
+  },
+  {
+    "title": "NEPRA Distribution Code (2005)",
+    "authority": "NEPRA / DISCOs",
+    "categories": ["Generators", "Demand"],
+    "latest_version": "Distribution Code 2005",
+    "url": "https://nepra.org.pk/Legal.php",
+    "paywalled": false,
+    "notes": "Covers technical connection and operating standards at the distribution level for utilities, embedded generators, and bulk consumers."
+  },
+  {
+    "title": "NEPRA Operating Reserves Policy",
+    "authority": "NEPRA / System Operator",
+    "categories": ["Generators", "BESS"],
+    "latest_version": "2023 / 2024 Filing",
+    "url": "https://nepra.org.pk/Admission%20Notices/2024/08%20Aug/1.%20Operating%20Reserves%20Policy.pdf",
+    "paywalled": false,
+    "notes": "Defines primary and secondary reserve requirements to maintain grid frequency stability and handle contingencies."
+  },
+  {
+    "title": "IEEE 2800-2022 (IBR Interconnection Benchmark)",
+    "authority": "IEEE Standards Association",
+    "categories": ["Generators", "BESS", "HVDC"],
+    "latest_version": "2022 Standard",
+    "url": "https://standards.ieee.org/ieee/2800/10453/",
+    "paywalled": true,
+    "notes": "International technical standard for inverter-based resource interconnection performance; full text requires IEEE access/purchase."
+  }
+]
