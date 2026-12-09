@@ -14,7 +14,7 @@ if not stations:
     st.info("No EV stations added yet. Add station entries to `data/ev_stations.json` to display pins on the map.")
 else:
     df = pd.DataFrame(stations)
-    m = folium.Map(location=[30.3753, 69.3451], zoom_start=5, tiles="CartoDB dark_matter")
+    m = folium.Map(location=[30.3753, 69.3451], zoom_start=5, tiles="OpenStreetMap")
     for _, row in df.iterrows():
         folium.Marker(
             location=[row["lat"], row["lon"]],
