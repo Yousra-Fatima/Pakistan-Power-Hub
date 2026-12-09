@@ -1,1 +1,6 @@
-
+Plaintext
+streamlit
+pandas
+folium
+streamlit-folium
+groq
