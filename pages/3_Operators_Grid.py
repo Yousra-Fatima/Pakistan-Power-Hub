@@ -367,7 +367,7 @@ ke_major_grids = [
     }
 ]
 
-m = folium.Map(location=[25.15, 67.05], zoom_start=7, tiles="CartoDB positron")
+m = folium.Map(location=[25.15, 67.05], zoom_start=7, tiles="OpenStreetMap")
 
 for feature in pakistan_discos_geojson["features"]:
     props = feature["properties"]
